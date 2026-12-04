@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T22:42:55Z",
+  "updated_at": "2026-12-04T01:59:04Z",
   "profile": {
     "name": "段永平",
     "xueqiu_name": "大道无形我有型",
@@ -12,31 +12,73 @@
       "name": "雪球本人账号",
       "status": "setup",
       "detail": "设置 XUEQIU_COOKIE 后采集动态；公开主页：https://xueqiu.com/u/1247347556",
-      "checked_at": "2026-12-02T22:42:55Z"
+      "checked_at": "2026-12-04T01:59:04Z"
     },
     {
       "key": "sec",
       "name": "SEC 13F",
       "status": "ok",
       "detail": "获取 33 份持仓披露",
-      "checked_at": "2026-12-02T22:42:55Z"
+      "checked_at": "2026-12-04T01:59:04Z"
     },
     {
       "key": "news",
       "name": "媒体报道",
       "status": "ok",
-      "detail": "获取 100 条 Google News RSS 结果",
-      "checked_at": "2026-12-02T22:42:55Z"
+      "detail": "获取 63 条 Google News RSS 结果",
+      "checked_at": "2026-12-04T01:59:04Z"
     },
     {
       "key": "summary",
       "name": "AI 自动摘要",
       "status": "error",
       "detail": "AI 总结 0 条，失败 10 条（首次失败：URLError: ）",
-      "checked_at": "2026-12-02T22:42:55Z"
+      "checked_at": "2026-12-04T01:59:04Z"
     }
   ],
   "items": [
+    {
+      "id": "news-6326d92a8aedb32f26",
+      "category": "interview",
+      "title": "首位拍下巴菲特午餐华人段永平发声：很意外！他看着还是很好的样子啊！怪不得他要退休呢",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "中华网",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-03T08:49:18Z",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wWFBvdWVvU2VSX2ZhWGN2bWdFR2lqX2NQbjlFMWlsblo0ZGtmdnctc3I0SWZVTEFnMkJ6R3FoTGVNbGNlcUd2MWlyUEJRMVZwaE1UQ2pSdFp4VjRlamxKN0czVWNSTHlTcjFhMVd1QTk?oc=5",
+      "collected_at": "2026-12-04T01:59:04Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
+      "id": "news-e504dbaed87a15384d",
+      "category": "investment",
+      "title": "巴菲特一生公开投资过2只中国股票，段永平、但斌等都受他“价值投资”影响，曾为中国年轻人解惑：生在中国最好的时代",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "每日经济新闻",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-03T07:21:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1senc4WW51R2pCVUJXdTFsVlVzT0NRUTJ5a2NvaHdlZFJ6QzZ0U05PYkpocVhmOUMxdDZWMi1pV2JfZUUzd056d0pHZTZpd3VveG9EWi0ySVJVbUZydkRpa2EwdVpfQQ?oc=5",
+      "collected_at": "2026-12-04T01:59:04Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
+      "id": "news-37d0c0395c845ff4dc",
+      "category": "investment",
+      "title": "段永平撤了，大幅减持英伟达",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "电商派",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-03T01:35:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJbzk0TDVtYy1Yc2F1T25QQ3dIRGdHYkRad2ZpYXFnenZRaFpLZlk2SnZ6WHpZVnJCbHlvM3JlMWV4c05Idlh2TnJYSVB2OG4wQnBXby1fNnQyMXhzWFNlZA?oc=5",
+      "collected_at": "2026-12-04T01:59:04Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
     {
       "id": "news-ac8204844d30b54589",
       "category": "personal",
@@ -46,7 +88,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T10:20:00Z",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcFhfZ1dmcFp4akg5R3BiVjZHMVdQcXpBSmdZOVVQQzVBMFVjbGVYVEJHdkZZNG1FeXRYWWJIV1pILWppZU8xZk5YQzlLdkVld2NoalpxQ1RaTk1XOUFRd1Rwa1VmQUs4ZmN6QmQ1M0pVOEYxZ1dXVnBwaDlDRzFubVFtdFNncUlT?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -60,7 +102,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T10:05:26Z",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFlCOFdlbDEzZXozRWtKc3VjVVB3MkR1a19pYUZ4Z1d2WElMTFI3M2RNVTk2T0JJaTVSaFM4bUhuVVN5cjNIVm95VGlKZE9hWDFBbWJqOWxOUHdkYnpZcjVpbzZsRXBIU2lzTVlCNFVSRjFYYWREdGxjMklmX0szaEJkd2p0a0xo?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -80,6 +122,20 @@
       "summary_basis": "等待 AI 摘要"
     },
     {
+      "id": "news-b349b0de942be449fd",
+      "category": "interview",
+      "title": "“很意外！他看着还是很好的样子”，段永平发声悼念巴菲特",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "京报网",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-02T07:54:40Z",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HVkdkN0hYRExvRlFtcTI5V2JfTTN0bGgtUGNUQnN1WmJicFU4SEtzdmJZOV84c255RWFpOGFYUTFGV0xNQ3M2VEtnR1poOUNJNF9HbTlMM3ZkTVdVQ3c?oc=5",
+      "collected_at": "2026-12-04T01:59:04Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
       "id": "news-156e8df9c86dd2d6bc",
       "category": "interview",
       "title": "“很意外！他看着还是很好的样子”，段永平发声悼念巴菲特",
@@ -94,6 +150,20 @@
       "summary_basis": "等待 AI 摘要"
     },
     {
+      "id": "news-d199e54aea2e43cd01",
+      "category": "investment",
+      "title": "巴菲特慈善午餐筹逾6亿 授段永平投资智慧 座上客问冧巴惹炒风",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "香港01",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-02T05:30:47Z",
+      "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOM1o0ZzY1S2RrdUlEQVIwN2RUMVFrYTFxRm9waktNMFY0dkY3alhZdndhbmJnWHVlRHZwdUJwOWtqWkNGenZDMjRGaWlTUl9DSVlOZnRoSEZZcVE2S3RuYkpFTmJsUUJjaGhDb0lRbzRyS09Qa2VKRENhTTl2dlUtTDNLeDZxek1tWkZuUWtHOENLQVE1bTJFdUNtcDYxeVBvZ0pxQmdIcEREZWpHSVh0MG9pZ0RXU3NvMHJESjRQNG1OX0Y2djRqUG0wNFZEaThYQkZraldESE5pdXNwNm0zTG1WcThDTElRNFhPVmsxV1I2eHFnblRwSkRSbGh4M3g2SER6ajJnRWlIX242c0FVSDhwdVlfN1E5Z0lvbXJkQkdwalplYVdZRG0yNVFvbmZ4b01uQkwxM3p6Y2RYM0VyMmxWNmotZmdKRVp2SnluOUNuSVlmY1BhSEYzMU1WNVdLY2Q3cERRa0JaTEhGWUxaNUQ4enVDS1B2aVh5bUNMQXdCZHVNN2hHSnlIRlhfUm05UHZmQlhpMXp0SWNzbFRIcV9XakJLb1ZzMkFaeklTYXRtdF84VjVyRGxDOFhWamdiU1E?oc=5",
+      "collected_at": "2026-12-04T01:59:04Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
       "id": "news-dc06a3b2e77f01f3c6",
       "category": "personal",
       "title": "巴菲特的21顿午餐：4位中国客人，段永平带黄峥吃出一个拼多多，有人掌舵公司巨亏70亿",
@@ -102,21 +172,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T05:28:16Z",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWQtc3kySVRJZ1lMVVNPVjZnU1ZhOW1lTGM4SWZrZ1BPTFZkcUJRQjBwa0VvWTIxS3dSdnhOeW9QMWp0bVhWZUV3N1ZOZjAtVWEzbGgtbzlOWmdyMUR6V1pKb3pST0RSZ0RoM1Q3dzRMQjAxajdFRlVxbUZMYWptcDJpenFxY25KQTljSw?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-d199e54aea2e43cd01",
-      "category": "investment",
-      "title": "巴菲特慈善午餐筹逾6亿 授段永平投资智慧 座上客问冧巴惹炒风",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "香港01",
-      "source_type": "媒体报道",
-      "published_at": "2026-12-02T05:27:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOM1o0ZzY1S2RrdUlEQVIwN2RUMVFrYTFxRm9waktNMFY0dkY3alhZdndhbmJnWHVlRHZwdUJwOWtqWkNGenZDMjRGaWlTUl9DSVlOZnRoSEZZcVE2S3RuYkpFTmJsUUJjaGhDb0lRbzRyS09Qa2VKRENhTTl2dlUtTDNLeDZxek1tWkZuUWtHOENLQVE1bTJFdUNtcDYxeVBvZ0pxQmdIcEREZWpHSVh0MG9pZ0RXU3NvMHJESjRQNG1OX0Y2djRqUG0wNFZEaThYQkZraldESE5pdXNwNm0zTG1WcThDTElRNFhPVmsxV1I2eHFnblRwSkRSbGh4M3g2SER6ajJnRWlIX242c0FVSDhwdVlfN1E5Z0lvbXJkQkdwalplYVdZRG0yNVFvbmZ4b01uQkwxM3p6Y2RYM0VyMmxWNmotZmdKRVp2SnluOUNuSVlmY1BhSEYzMU1WNVdLY2Q3cERRa0JaTEhGWUxaNUQ4enVDS1B2aVh5bUNMQXdCZHVNN2hHSnlIRlhfUm05UHZmQlhpMXp0SWNzbFRIcV9XakJLb1ZzMkFaeklTYXRtdF84VjVyRGxDOFhWamdiU1E?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -144,7 +200,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T04:10:19Z",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16Q3ZTR1ZPTlBCMk1MWi03TkVoVWFuOUFlNHQzVWNGSVhud2lKTFdsVlZkelZ6aDBLZVlVNUtPZ2ZXWlRkZENZZUFMQ3BSazVSU3REckZwd1FLYUZUczlaQ29zQUFMUGJ5amI5bVhB?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -158,7 +214,21 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T04:06:03Z",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLUxYRzJoeVNqXzRtMjZIeExIYkhpS211cU1TRzJNc2dGVEJvcWpnS1BMdUQwMnVNMlMydVpZZnVyNEtsNWpUaDRQYVFhTkRHVkktbW95c0xndFczUFBHVkRlLUo0SllkMWJzXzRFWTBXX3ZIYm9xQjJ6Ykp0OXBGYjdUVUZBUUlkUzlFOA?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
+      "id": "news-4a596c7139be430418",
+      "category": "interview",
+      "title": "96岁股神巴菲特去世 首位拍下巴菲特午餐华人段永平发声",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "新京报",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-02T04:05:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uLUV6MWduZ2ZnTFBBTThTaTVnTnowS0xpQjB0NVpCSTV3VzFNa2dHTDB5Y29vZGFtaFFPeEpMZ0pVYkdreGx2Q3REcWxsQURqZUhPMkRRZWZ6dHBUVENTelp3?oc=5",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -186,7 +256,21 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T02:46:09Z",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kQkNFQ1hWYTdwRjAwczdpMzRYTUdvTkhsT3k4ck9iSFIxT3FDUnp5LW1XT3pFTUhSTHNfSGRjUV9aTWdpYjd4YkNPMUE?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
+      "id": "news-db66ab9fc1c88a9322",
+      "category": "personal",
+      "title": "バフェット生涯屈指の名演説。段永平氏自ら「10回視聴した」と語る",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "深潮TechFlow",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-02T02:33:07Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHNqMkxzVllBaEtfWGtkVGc2RS11bWtpU3AwcW9MRDh1eHMtemw3MWdJRV9ZNEtDdEVJMmRqZTNRNDBjdU8zOWRtLW5IWndrSlozNi1iRWhJMjRFTVRtVnVfNlhBb1pNeXo0bEtVcFd6RkM0dkFlVGxYLVJJYWF5Y01zWUtqMXBJellKdUFhWDBaRjQ4?oc=5",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -200,7 +284,21 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T02:08:00Z",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95Vm9HS25NSEMzX1ctSTU5YWkzU0dfTnFQVVVQOXYxR2VRZFB6cVVnTC0xbHVwUXpCbkZJWkdJajgyUGRZQWZvbk1hTDN5OE0xMTNldDUtdzI1THdhVTJRaGhhTWM?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
+      "id": "news-50a9c07ce31f10d738",
+      "category": "interview",
+      "title": "段永平回应巴菲特去世：很意外，他看着还是很好的样子；其曾以410万元拍下“巴菲特午餐”",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "QQ News",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-02T01:23:38Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSX2dJLTNlckZWVGlkMTV6NFJaSDNHQkpPS3cxbmlhVk5wN3M4b1BfZk1fOThyMlZXSUZ6R2NLdG1LLWJudHpMSUNCM0M5VGtJcXh4RENB?oc=5",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -228,7 +326,21 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T00:55:00Z",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XRWlIYzRCYk9NVUJNX2p1X3lLMUhyY1FHbUFBOV83NFhHM2x1RlpycTh0elY4MUtyMm5yZC0wUWdwZjEtanRqV3lQU3RrdjVCWTlkank0SWFrblBnR3BPQUFXYw?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
+      "id": "news-3f0543591043e97a91",
+      "category": "personal",
+      "title": "96岁巴菲特去世 段永平直言很意外：他看着还是很好的样子啊",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "驱动之家",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-02T00:52:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRcWM2RVNRS2VnVzBGWWRJcmsxdFpwTU5MQy1YYmtlbmE0dEtfZnlsY1dMeG1SWExqWkdXODdhdXZoUWZlMG5nUm1BOTFyNUNxZGtVYnA5aTc?oc=5",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -242,7 +354,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T00:48:35Z",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9paHVmQ0xxaU9TS2JMNU41UHdCeG9sYTQ3VUpKbGpsWDJzNUR5cU9RcVhMNm9MRk9zV0U2ek9ZY1JNRXZMV0JpM3lUVzc?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -256,7 +368,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T00:41:00Z",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HRHZRSE9Fd3FDSUZFemhqVVJVSmQtWGpGSFZaTmx3cVZqMDhpRE1ncndSdjNTS250eGRDM3UwTWNmYmpibmtJTEJGSnJvQjJOd09z?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -270,7 +382,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T00:35:18Z",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmtFS252aUVkUEMwLVF2UWNiTVJZcHl6R3hORmxMQ2h6T09QckxMS19NaDlCQ0ZKWUtmYjFmQ0NYQ045WTdUZTVRUENpbTVQT3BrRFdSODRhaXQybjA4NEZqV244WF9lVzhLbTZOV3lPb2puUlNiYjdOMExvU0NHMlBsVEtsLTZBVjNQZQ?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2062,7 +2174,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lN2JhTTduMmEtTGVPVVVmQUFTbVBheVRDS29iWkVuM3Q2WTlVRE1McFdyN3ppRWI5TFhYcDRYV3NNWUFxbDVFdzNCOHpWYTBaUnFwLUp6cjRzZzdBc3ZrOThjY1B5QQ?oc=5",
-      "collected_at": "2026-12-01T17:23:02Z",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2916,7 +3028,7 @@
       "source_type": "监管披露",
       "published_at": "2026-11-16T00:00:00Z",
       "url": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/xslForm13F_X02/primary_doc.xml",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "原始披露",
       "summary_status": "source",
       "summary_basis": "监管披露说明"
@@ -3252,7 +3364,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-13T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53UGdjWE5zY1EzaGoyV2lVb0ZTTlpDLW5WTS1IOEhuRG5LR3dFSHZONFNqT0xwTDhKR2xnWmtDMW5aNXh1ZENCU251TXIzYXdnVVMyLS12cFR4WllKeHhVSVg5OEJ6OTA?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -4218,7 +4330,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-08T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8ybkt4XzRMLTdYX3RHVUxBV3JfVlZLREtTMEUzQWtxdFhSVlJwV3ktay1Tc0JaQmoyT2tXSFVmNmdjcTNDSmIyV1RHdTBoR2czNTdJ?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
+      "collected_at": "2026-12-04T01:59:04Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -6921,118 +7033,6 @@
       "published_at": "2026-10-21T07:43:00Z",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWWFPVmNqTHNaUnBqTGFWaVc0Ulo1MHVZZDFSTXpZcXdJMWxJVFNqa2tlY0hMNHB6Mjh5ZzJSbUE2QmhGS2J0aUNZUUl2Rmw3NFltZkxkYlZBdGpTN1hQSEVLRk1JT0VxT3hoVDljN2hBMkwyTHN5OF9DNVRiRkN6ODVrcklkaExkVFhYX1o0N0JPT3BQWUE?oc=5",
       "collected_at": "2026-10-22T06:06:55Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-9a00f4cc07c05f9f14",
-      "category": "interview",
-      "title": "跌破举牌价后段永平谈泡泡玛特：还会再买一些，对错过几年就知道了",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "财联社",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-21T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1taE5BMjM0Ti1fOXNLckZUT0lIUUctdjFnNGRQR3hfZVdMOE1hd0VRM3VFem9ISjlUcmhLV2NNTWNLOENibURJaA?oc=5",
-      "collected_at": "2026-12-02T22:42:55Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-db42513f0b5146a18c",
-      "category": "personal",
-      "title": "泡泡玛特五连跌！段永平：还会再买一些",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "东方财富网",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-21T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94M2oxc1Y2WU90UHFTMTlJaW9aakVUSEFtVFdYSnlqV3ZBNTBYMFNEZEljRkhXSUt6WW02MWxYejBZRGZJU3A3SnBBUTRFaElOeUd0RXVYUHE4R0Y5bVhmTmh5SkdjU0E?oc=5",
-      "collected_at": "2026-11-21T08:16:28Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-61d6eb8ebc25983055",
-      "category": "interview",
-      "title": "或浮亏20亿港元，段永平最新回应",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "21财经",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-21T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjRaUlFPbXFlXzNIdmpwRkctMVBkSUNVeHpBcXVkVWhRY1FCX09DcXRtdVZReXhna2tBendlZXMtaEdsOFc5aHEzTVdzdGFkY29qVHdMNjc1U2psdG9CWUs4dWdGNHdsYXl4TzdPLW9Vd1AwWExXWmltVURZZHIzeVdiQktTMF9HZWN4UEhBWQ?oc=5",
-      "collected_at": "2026-11-04T07:29:19Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-ad2c64318bcb2e77ef",
-      "category": "personal",
-      "title": "泡泡玛特五日跌超13%，段永平：我应该还会再买一些",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "京报网",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-21T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VcWd0YzcxY3liQWpMUjBJdXBVNTZidFBrOWkwUTZUUzZkOC0xZnk0eTBvTGVBeWpLcnFxbDRadG5fMjN0b09QX1pGLVpvd1VvV2psR1VTT1VhT1EzTUE?oc=5",
-      "collected_at": "2026-11-04T07:29:19Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-258732dc78a8634b97",
-      "category": "personal",
-      "title": "泡泡玛特五日跌超13%，段永平：我应该还会再买一些",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "京报网",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-21T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SLUw5WDRXV1hheTVEdlNMNmtMZW1nc2k5Wmw4bDV6RGJ5U2NlNFB0SjBrSHc0SnZrWTc0eklicm96SlFlcXFiYTBtOVlFN3IyV205TFJEZ1pwTGZpQzltaFRFQTE4ZGttNjZrWHR0SkVjdw?oc=5",
-      "collected_at": "2026-11-24T10:54:49Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-16ddc8f059207ee0ef",
-      "category": "investment",
-      "title": "段永平：还会再买一些泡泡玛特！股价已五连跌",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "证券之星",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-21T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ZkhRcE9kSWtYSnRlNTNKYUdQLWJBNkhtbGJydTVlTXR2VnFldnJDNlRQUUxSSmdkWEpNTFZ4VE1udzRFZnFzTkx1anIxanpZdDd1ajVuODVWSzNQaUJCcA?oc=5",
-      "collected_at": "2026-11-04T07:29:19Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-ddd04456f50e1f4b20",
-      "category": "investment",
-      "title": "泡泡玛特股价五连跌，段永平发声：还会再买一些",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "搜狐网",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-21T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TQ2UwRHU3cmoya0xSWWN4UC1VdDBrTXJKTF9sREYzQ2hySlM1TllrQmdFRWJ5Yk5OVFZ6ajhIYTcwOUo0N1NLVGptLUZJZzdDc1QtSDRB?oc=5",
-      "collected_at": "2026-11-04T07:29:19Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-901d92795681300749",
-      "category": "investment",
-      "title": "段永平回应网友询问：会继续买入泡泡玛特，但不会超过公司的10%",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "新浪财经",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-21T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1BBQWUxVk04cTZnZWtoamdyWE56RXh1R01mWWFqYXhpbXV2b21LRkhDR0JtbmV6Nm1TZGF4aWZqemU5MlZ2c2xkOWpsZi1VUlo4bDJ5LXB6SmFkR0gxbnY5XzF2U0dmSEU1OVdVaEUySi1mRzNITzlTdFI3SGREQk93WHlHa2M5NUxnN2Vn?oc=5",
-      "collected_at": "2026-11-04T07:29:19Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
