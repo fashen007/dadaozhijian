@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:35:15Z",
+  "updated_at": "2026-12-13T14:26:00Z",
   "profile": {
     "name": "段永平",
     "xueqiu_name": "大道无形我有型",
@@ -12,31 +12,59 @@
       "name": "雪球本人账号",
       "status": "setup",
       "detail": "设置 XUEQIU_COOKIE 后采集动态；公开主页：https://xueqiu.com/u/1247347556",
-      "checked_at": "2026-12-12T15:35:15Z"
+      "checked_at": "2026-12-13T14:26:00Z"
     },
     {
       "key": "sec",
       "name": "SEC 13F",
       "status": "ok",
       "detail": "获取 33 份持仓披露",
-      "checked_at": "2026-12-12T15:35:15Z"
+      "checked_at": "2026-12-13T14:26:00Z"
     },
     {
       "key": "news",
       "name": "媒体报道",
       "status": "ok",
       "detail": "获取 100 条 Google News RSS 结果",
-      "checked_at": "2026-12-12T15:35:15Z"
+      "checked_at": "2026-12-13T14:26:00Z"
     },
     {
       "key": "summary",
       "name": "AI 自动摘要",
       "status": "error",
       "detail": "AI 总结 0 条，失败 10 条（首次失败：URLError: ）",
-      "checked_at": "2026-12-12T15:35:15Z"
+      "checked_at": "2026-12-13T14:26:00Z"
     }
   ],
   "items": [
+    {
+      "id": "news-cd97399811763b0e02",
+      "category": "personal",
+      "title": "段永平给出的两个答案：AI和泡泡玛特",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "新浪财经",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-12T15:28:12Z",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRV9ndVdvTEx4dHJZdGw5MlVTOUg3X2tYRkc2aWU4dGNPSXVMUGNuQnIwM1g0RWlHN1RHdHVwaFdUdlMtUjF0bHpHc0R6NndnSHpWcjhBVElWcE9yYzRHTXVMVjFpcjVyMHVPTFZlY1hPc2RUWV9xS25xa0Y0TWNVcWhxNHB2S3pmdkNBdEFsSll5WjhJQzRsZmNvOENsZkNvUnI4blllVHllRWNrQ1Z0STR4aEI3bG1PV281SXFBYVg4YVJUSnY1MER6Wk8xd21qNXFIYWxSRWR2U3M3aDRkYkZxSC0yOXYtZUxfQ0RfRXp1bkg4UjJnYnlqQUY0cTNSSUxzd1JSMGwyOVl1eWRv?oc=5",
+      "collected_at": "2026-12-13T14:26:00Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
+      "id": "news-e647828bcbb8992b5a",
+      "category": "personal",
+      "title": "今年 3 月底到 9 月底，段永平把手里的英伟达卖掉了 83%。不到一周，英伟达就见了顶，从 239 美元一路跌到这周的 125 美元，几乎腰斩。 卖掉的这 1152 万股要是留到这周，按 9 月底的价格算，市值会少将近 12 亿美元。 这…",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "Longbridge",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-12T11:30:03Z",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53RVpVMUtnZGthZHlDUk54RVlyQnQ2Z0N6d1JKR1RWZnh0RmZmUzZGNnluR3hZYmRuS3pKa1RBbkMwTVBRMzlUblQ4dGNfNDlhTGFLaVFnTQ?oc=5",
+      "collected_at": "2026-12-13T14:26:00Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
     {
       "id": "news-b08f38391e54dc77c3",
       "category": "investment",
@@ -46,7 +74,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-11T07:30:25Z",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa0hPak1aM2tUZV9FMGU3clVqNXJkOTZlVlF0OFN1NmRvUGJub2VlejlvRVVGTFVpS1hCMWlsRWg5SmhCbGpiZkQza3Z2ZHNIVkYxaTRRMmJON1dkVFY4VUJnZkpKeXZxSXBGUjY1Sy0td3hOeWpoNWEzUmJQV0wxSjFscXVzc3BCWTk2dDlDX0swd3l0U1hVWmtBWTBjU0g2QjZoWnd6akEzSTcxZnRrd0F3?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -60,7 +88,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-10T12:57:26Z",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VelNPZTF0SW9PVWVnS0J5MVNnaC1FR0lSdlZ0X0Joc2lVQUFReFplWXVKLXcxVjZVbGQ4WVU2Z0I2TzRfbnhCNzR5U0hVbzA?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -102,7 +130,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-10T09:41:25Z",
       "url": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxNTXdkZ1RkZzJnV2EyUkZINUR0QlJVTDMweHJmS0Z5TjhCQ3dIb2wySjlQVmRpM0lNSFlBd3Qwb2JfV0JFMnVHdlE1U0tpemMyeTlIb2Q5Wld3b2k5MVIweU5nUjRvWW55Q0ZGM3UxVDNBVXhxZ2YwcW43dkswampDTU42ZUtCbGFmZmNYWGNFb0pFTTBCOEhPYXFDZnZ4UUxFQ1EwWE9Ec0ZCS3FHZXFaLVBQakwwOS0tVEU2eDc5bmdjYUlMMVdWRU9TVElEOWxlVWg1Y09ZMzBWbDluRVlkcUtyZHpvZ21PbmNGT0N5RVMwU3lGc3FHRnJzYjFhTktxSi1acFF6ODJxQkFmZjZMNzQ3M0V3cWhqQVRjVGMxWWNheTRMNl9vaDd4VkVGam4yTFFmeXBjVkMxbzJKRW13dmN1SFFnUkdHLUg4aGdLdElpaUZFV2xiQXJxWHk1SGN0SDhsbTY4WXJmQkdmdmhoOFljVlIxZFNOa0h4ZGd1akRoYlJ2dWhqS1F2eEcxOS0zTWZ5cl9rLXkzSERPbG1BMHBEbXdxbWN2eTdVQWJEMzJDaW51YnlEUlRNUmN2RERiOE5VZGlYMEZUVlp5ZkZFZ1ZXUTM2LXR4Vm5GOHl2T2xWZkdqUTZvQ01TMDNCU2JEc0ozN1Jpdm5UNFIzYXdvZlFCSFNtUDY0b0pKdDg4R1lpbWFsZjFWM09SNHhXNW1fU0Q3Q2daZGdTVkVXRGZaeFFGQk9ndkwtYmxZWWU2WnlwQUI1amRoMjYtajh4OGRUNnpXRWVYTnN4cDNSTExDOTE4Yw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -130,7 +158,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-10T06:39:00Z",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNHBTN1h5dVBLdndPTkJrcm9qLWFmM2szbDkyZDVEcE42RFJKVW1DdHMxczdzclJGaUJSeE9TbGNKVTF5a0E5LUFNNGZfUG1Ubzh3NmZCV0k?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -164,6 +192,20 @@
       "summary_basis": "等待 AI 摘要"
     },
     {
+      "id": "news-47816cdeff14cae11b",
+      "category": "personal",
+      "title": "段永平：大家都是普通人，除了马斯克",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "Sohu",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-10T06:01:00Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjlXdDQ3Ny1KeHdORkk0RkZFT1R1SW9CdUR6TExuRmxZeWJydXB2X1BIMVpZeFVhdjhxSnE4TGJ4RkNuZWVHMTEyTU1UWE9xc29GcDlGX1k3VmtrNHpzU0h6MktVdzQ5OThyeGlleHN0bGdhcndQM0VRaldlNUlSdXdkLVRlbEMtNnJFdw?oc=5",
+      "collected_at": "2026-12-13T14:26:00Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
       "id": "news-1f6015336dd10fec61",
       "category": "investment",
       "title": "谈谈顶级投资家段永平先生",
@@ -172,7 +214,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-10T02:02:00Z",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EWGNRdWs1UjFVV2RITTBDbnhXcXVod1hHV0o2TGJkUm9XSkdaOXlOZ2loX2gyczRRLU4yN2lHV3hDUXZ0bXhwNG9DczU1SmJqU0RLY3k2VDB5UTVPdnhUQzFIT0hmUlphckVv?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -228,7 +270,21 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-09T02:03:37Z",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMaGVEamx6d2dvaGgyd1pLcFBwTFZtZFFFM3RVTlJQbEtwVW9QZVIxYVUzQzF4dnRDMFEzOXF6Q3dWUXhFdW5Kb241cHhyVThYWGNMMGpxQmo0cDg?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
+      "id": "news-1ad966d7249681c9c5",
+      "category": "personal",
+      "title": "看好茅台生意模式 段永平抄底赚了",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "东方财富网",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-09T00:08:36Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uVjMwLXc3WFRwVkxLLVFudmZrS0JBRmV1VEJJRGhJRW5FSkFQVWQ0clpnYUVIQWhrVEpOSkh6S0xYbTUxbG1JY055LXFFX1hzWU9ENEtBZWhNdzlZWURmcVp5ci1BZw?oc=5",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -242,7 +298,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-08T23:22:18Z",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnFDRkx6UzBMcnlvTVFSMGtiX0xFT2Z4aVR1UXRZYV8xbjIwcWNIeFdxVnBPbVphbV9fSGNMa01LVXRjenE3bVZldW11NXY1VWQxU21TM0ZuQ1ZzWWRaWW1LQUY0bEY1TVdmUFJOb1FYeFZjTks2S0R5VUdEOWdlZ1NtcFNRaE94?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -270,7 +326,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-08T11:52:00Z",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMG9ZMDFycm9pLWx3U0RWMkdXb0ppSXVBRW9HUXJ1NXhUVlZ0dkEzS2xGc3VWR3pycmpGMExCUjZjYU5aOUFRand5NlpQVmM4TTRfNUZ1QnNlWE5RU0NlS3E3Q3owU2ZSN1Q4MkJtUWg4a0tLeWVORGNBTXJvaWVSVXNB?oc=5",
-      "collected_at": "2026-12-09T12:45:39Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -298,7 +354,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-08T08:50:00Z",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLaElvdlhUeTdadV9HYkZkLXBJVmxocF9tc2ZFaUNWNGp2UktxRDNTd0t2T0ZJOUpzRDN4aHhtbGdLQmNDQ09TYXU4aWlfdw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -312,7 +368,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-08T06:43:00Z",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pR0NBM203U1JmTUdfZ2wwSTFUZmFTcnRRdmJLM0ZKYTRTX19PV0tadWxTQ0RZeEk4bG9TNXpWSlJnYnVVdmk3RnZyWlg1RUE3UGJZWlhrdW1CUEducmsxNQ?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -326,7 +382,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-08T06:23:15Z",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MbEQ5d0ROYUpzaWZBa0RtNzhuQjlOWlFuQ0xDWTk2VmZFSVlaYmhIUWhOc0hBVmxRXzFuMlk2LUNWZUJfd1F1cVhGMGx5MjdRMHpBTWxEOA?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -340,7 +396,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-08T04:56:54Z",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1haW9HekNmbVJyYS1yaGZQcFlJOTMwbExEWllMaHBaZnZzZDlnQlhKWGVtNk4tVXdNb0ZmRElaWkhrTUpKdnVMd2Fhb0hPQQ?oc=5",
-      "collected_at": "2026-12-11T16:23:33Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -368,7 +424,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-08T04:25:05Z",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUotZ20tTGhhby1RVDM3X3hJMXZfMHRCdlNlVm5YaThiVjF1U0ZNN1lOR3VWMjlvemotT3hWOTFjMndybWNDY0twRVRkUUZTU2hNZE1CM3VsUjBydjR1Y0F1NnZpRmo5S25JSl9uTXlBVC1rSWFodmRRQUxRMmRuLW1TNUhEXzhScC01RXJZQ0lfY2tDaURIY051NEhuS2ZxZzBrdmNTNA?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -410,7 +466,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-08T03:00:45Z",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtTEJnVHFCdWRyRjNTYldUZEpHU1RzNEVYM2R1SFhOaThTU3A0VXlrYXFFZTVKUDF5NEl4ZFVyZkktQzhUS2VpUkFwSVBMMnJvS0QxZFVvQ1VjcGtudjd3T2wtTnVKMnE1bG15WWRDTUk?oc=5",
-      "collected_at": "2026-12-11T16:23:33Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -424,7 +480,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-08T02:48:28Z",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VSDNqeU5OOS11WUJQaTF4X2RSbmZMNGMxUWdzNWhCZE5QVmFmUmN6dGxpWVdIbHA4a2Q5NUpoNGxxbXFQWGxqQTJPU1ZKVVlIQXBHdlFDVQ?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -438,7 +494,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-08T02:47:48Z",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OQXZkZWV0Q3c0QlM4OG9vR2JzRF9wREZpSjJCcGQ5a29ONk1QdFNtQTVfTFNHS2s5QnJIbUJ1dldTMnM3WVh0VklMWjlGRW5lZDBqb3FVeWI5NVVmRW9ubWh4ZTdxUDMwUWp2NER4VVEyN3hPdzh1OUdrQUpYRWs?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -452,7 +508,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-08T02:44:10Z",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WUVF1dE1Ia1dydU95WnNkVmRkU25FSnhxQWowbG1xRmFZRGRiaE5aNWtZRWs0WFlUUjVNX054S2otbUxNOUxEaTUxVUcycmJLR2JWTExvNUhORXdhV3NpOVN3MEc?oc=5",
-      "collected_at": "2026-12-11T16:23:33Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -494,7 +550,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-08T01:58:00Z",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05Q1B1b0RPV2MxSVBxel9hODFrbXlQTWpFWWZqQTNmdTdmSm9xbmUwY0Z2UVVHTTVPbTJkSjQ2b3B5a09OeEV6QTItYWxzNUpTSHpMNWZEdGI?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -648,7 +704,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-03T07:26:27Z",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92RFo5c0xGNjNRUGM2OUVvSVZ0UE91dGg5MTF6OVJsVU5ZRk93NWJJMEZ5S1hiTGswamRCTEc5cno0QWlVSkExZ1ZhNWxtVkpq?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -802,7 +858,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NaXRocHVFVkw3Z3lDREhZM1ZsWFJRZHdsU1l5a3RDWk1mYlp2MVlyeEw1OGxONTNEd3ZRZkxvYlRIU0IzcUt4LVNhSGw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -830,7 +886,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T07:54:00Z",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93YzlKVy1qWDZXZHZUa0w1TEZLMXhNa3Ixb0hlZTZnUEtXa1ZJRENFd0MycXlkelVRUGRuSVJWb012dlFFOFVKN05nRlpCNms4U2JWN0JLSjYyTU5nU2o3TUFCbFl1czE1RHU3WE91MEdsUQ?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -914,7 +970,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T04:10:00Z",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUU1aWDMxSEp5N3hQQTcyeVI5QlR3U1RSSzZPVWFPREk0Mzc0ak90dWRvbmtnT0tTaFlsT2NVWGNNS2FmRDdNMVpqLVp5WkxxNkUwbDQ0djlxR2JVR2d3OVFIUGRRZFQxaVJ5dHlyTWhEZTcyMzFTSkpCeXhONjVGSmZvUkRERUZsY0JzZ0EwQUNMcUVEcXh4N2xRbDZUdw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -943,6 +999,20 @@
       "published_at": "2026-12-02T04:05:00Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uLUV6MWduZ2ZnTFBBTThTaTVnTnowS0xpQjB0NVpCSTV3VzFNa2dHTDB5Y29vZGFtaFFPeEpMZ0pVYkdreGx2Q3REcWxsQURqZUhPMkRRZWZ6dHBUVENTelp3?oc=5",
       "collected_at": "2026-12-08T11:51:46Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
+      "id": "news-577e7ecd50a2ee14ff",
+      "category": "interview",
+      "title": "段永平回应巴菲特去世：很意外！",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "中华军事",
+      "source_type": "媒体报道",
+      "published_at": "2026-12-02T03:27:57Z",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tbVRjZXlsQTd2aXBpTWRwS3E3bUQyMC10M0VDVlhteEs2RGNzdDBObThibkJ5NTFrd1FzcUIyRXFrRnRFaXROS3MyZ25wSU9FMFJEUXRwbTNhZU9lUmFFci1WLW11QVNjM1VNZmFHb3k?oc=5",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -1082,7 +1152,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-12-02T00:52:00Z",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRcWM2RVNRS2VnVzBGWWRJcmsxdFpwTU5MQy1YYmtlbmE0dEtfZnlsY1dMeG1SWExqWkdXODdhdXZoUWZlMG5nUm1BOTFyNUNxZGtVYnA5aTc?oc=5",
-      "collected_at": "2026-12-11T16:23:33Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -1186,20 +1256,6 @@
       "summary_basis": "等待 AI 摘要"
     },
     {
-      "id": "news-cd97399811763b0e02",
-      "category": "personal",
-      "title": "段永平给出的两个答案：AI和泡泡玛特",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "新浪财经",
-      "source_type": "媒体报道",
-      "published_at": "2026-11-30T10:51:02Z",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRV9ndVdvTEx4dHJZdGw5MlVTOUg3X2tYRkc2aWU4dGNPSXVMUGNuQnIwM1g0RWlHN1RHdHVwaFdUdlMtUjF0bHpHc0R6NndnSHpWcjhBVElWcE9yYzRHTXVMVjFpcjVyMHVPTFZlY1hPc2RUWV9xS25xa0Y0TWNVcWhxNHB2S3pmdkNBdEFsSll5WjhJQzRsZmNvOENsZkNvUnI4blllVHllRWNrQ1Z0STR4aEI3bG1PV281SXFBYVg4YVJUSnY1MER6Wk8xd21qNXFIYWxSRWR2U3M3aDRkYkZxSC0yOXYtZUxfQ0RfRXp1bkg4UjJnYnlqQUY0cTNSSUxzd1JSMGwyOVl1eWRv?oc=5",
-      "collected_at": "2026-12-11T16:23:33Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
       "id": "news-9355f5ba154eb31546",
       "category": "personal",
       "title": "段永平：不知道黄仁勋会不会有啥报复行为",
@@ -1298,6 +1354,20 @@
       "summary_basis": "等待 AI 摘要"
     },
     {
+      "id": "news-42004eebb864c5f1e7",
+      "category": "personal",
+      "title": "段永平：马斯克确实显著提高了我的生活质量",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "大河财立方",
+      "source_type": "媒体报道",
+      "published_at": "2026-11-28T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tUXhFdHRjY1ZoYjR1Uy0wc2JXYzFDZlYwbkJKMURCbDNUeWxNcnk4RFdVaTJkSW9yWDl6X3hqRmo1NkJCN05ZejF6X3VCSy1ocGtFbllzOUtNeGFWUDlsY0NqNFJoWGZOdlZQREVzU3pnQQ?oc=5",
+      "collected_at": "2026-12-13T14:26:00Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
       "id": "news-c08c94cbc8e81cc6fe",
       "category": "investment",
       "title": "英伟达高点以来市值蒸发超2万亿美元，段永平暴跌前大撤退，但斌加仓死扛",
@@ -1348,7 +1418,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-24T14:34:35Z",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13bmxyVUNwejg0bHZ6a0pZWGlWYW92LWZyMzVRMklpa3ctRWlzMm9vZVBGVG9tNlV1a0JMc01TWWUyTHMyQlA5dnRJb3NJR29uZV81N19XbWdFS3huUzd5eA?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -1376,7 +1446,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-24T10:05:20Z",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBINTlRN0hvY1NSRDc1R25GbVFySFg5Q1k4aU5JYVAtLVdtcUc3ZE5zbWt1amdWbGlOZ3l4cHRPcUU0czcwVWx3VjNpTWREcWx3RV9yTDFmY2c0T2Ixb2V1dE9UZ3JqZw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -1648,6 +1718,20 @@
       "summary_basis": "等待 AI 摘要"
     },
     {
+      "id": "news-4bdf7555ebdf9a7f6f",
+      "category": "interview",
+      "title": "段永平表示自己不想再讨论个股，但赞成他们这么做，称是亡羊补牢；他并指出PDD 不需要做大模型，认为提问者对这些生意其实...",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "雪球",
+      "source_type": "媒体报道",
+      "published_at": "2026-11-22T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByTktVOUJ5eTQyczdQb2JBTy1CdlZjLXVBVHFoRXdTcE9jaXRiSDZ0WlIzTnpiRjBqMzVOVGFQcnZ5cXZfV2luV2dvOTF4M0ZhSXdwNnZB?oc=5",
+      "collected_at": "2026-12-13T14:26:00Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
       "id": "news-246c00019f9df3d0d3",
       "category": "personal",
       "title": "段永平：对字节6000亿估值有兴趣，潜台词是上市后",
@@ -1712,7 +1796,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-21T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhU2FoMUFWSUd0WjJXd2lGV2QzS1FXLVNkV2JCRnUzenB5YkhBWDFDWGxma3p1bGVseG01RkFlSUZHTnNXc0hfZ1NZY3BKYmozbFE?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -1740,7 +1824,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-21T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80VW5BZk5QS1prQnNtLUhBcmlCYzJQZ2xjMUFTZzBMamZEVkxrUzg0MUl2UWtjUWNCUXRlLTBJWUNsNkVDLXpmNGdQY3VnNVNpX3NUdVE5dlk?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -1900,20 +1984,6 @@
       "summary_basis": "等待 AI 摘要"
     },
     {
-      "id": "news-593f57e67b2848f7b9",
-      "category": "personal",
-      "title": "段永平：字节跳动确实很强 估值6000亿美元我会有兴趣",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "驱动之家",
-      "source_type": "媒体报道",
-      "published_at": "2026-11-20T08:28:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iem4wRHhRZ295LU9teXR1d2Q4cF9zd3JnWlhBT0lHVWUwekhVOWJ3SXQwS1lJd2JRaHhTR3NwWk5jOFNYajVKYVdKcENrY2VvRG9YMDl6TXg?oc=5",
-      "collected_at": "2026-11-25T09:51:01Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
       "id": "news-2dbf1e3d4a160841f9",
       "category": "personal",
       "title": "段永平：字节跳动确实很强 估值6000亿美元我会有兴趣",
@@ -1928,6 +1998,20 @@
       "summary_basis": "等待 AI 摘要"
     },
     {
+      "id": "news-593f57e67b2848f7b9",
+      "category": "personal",
+      "title": "段永平：字节跳动确实很强 估值6000亿美元我会有兴趣",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "驱动之家",
+      "source_type": "媒体报道",
+      "published_at": "2026-11-20T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iem4wRHhRZ295LU9teXR1d2Q4cF9zd3JnWlhBT0lHVWUwekhVOWJ3SXQwS1lJd2JRaHhTR3NwWk5jOFNYajVKYVdKcENrY2VvRG9YMDl6TXg?oc=5",
+      "collected_at": "2026-12-13T14:26:00Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
       "id": "news-80c78f34d707c469d1",
       "category": "interview",
       "title": "段永平谈字节跳动：好公司未必要上市 6000亿美元估值会有兴趣",
@@ -1936,7 +2020,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-20T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Pc1VYYTFvQlZEV3F4bFljSWhhNUs5TzZtYzZUSTdLQkJfYWkzWTF4b0JycFI3ZnRuWHVWM3BEZW0zUVZBTHlUY1o4ZmhvS05OOUcyWjFkNjhUWlVUVWtJc2V3?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -1950,7 +2034,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-20T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObElUUnlnRS1wV2QydjVoTE9XcFRXUmFHUTNQOVQzV1VfVTEwanlfRzdLdG9JcXIxTUFSR2NhRklxd2xiYVFGOFF3TEl1c29wblpreWthN3B4a29Kel9UYXp5ME5DMjBac1dCZ3RIOXc2bUJialRyb1JCZmlydmxrRnF5cmsxMEx2cW5TLUZNMA?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -1964,7 +2048,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-20T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Db0hkX1JtUTZVeHNvSkRQTkFkY1hxajR5U0R4S0xtOWJmMHpHczBGaVdmWUR0RGxPdHJoTjlTNEtlaGYtZ1BnZ3RyczVPN3hIUF9mdHRnT205bjUwd1oydE9UYWVOZw?oc=5",
-      "collected_at": "2026-12-01T17:23:02Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -1978,7 +2062,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-20T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpc1RlMFNjU0lvcERLZ0lSTTZ3cmxBTHdLOHJ4azRxNVZOVGw5cDNrMGZzOWNYS1JOXzBsRHpBYkw4aHJYdHNjTkFEMEtYaUw4RDhCTnd3?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -1992,7 +2076,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-20T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xT01PU3dIU2Z4eVhfTFZwakZoY1JtVjNoSTlzbmdiUl9Bb1VkY0NuN2VCX29qXzVHblRXTXJYa190UnIxUzdRZ1FLeEI?oc=5",
-      "collected_at": "2026-12-01T17:23:02Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2020,7 +2104,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-20T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vOUxuaGNGdXpRN25OOTVTOXBoc1V4dEptS29RaFNkNkZPUWZVdUIxeEtqZkN1ZncwQ29xVFptb3BJaEktZ2JfQXdLSmVqYnVJRmtRN0J3?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2062,7 +2146,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-20T06:23:17Z",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEJydzJGODVVbmVZQk1OeWwyc19rbktnRzhjU3pnRUxuLTNoLWRodW5Qb200dHdTMnRIS3ppSlBxRUpjZnF0MmFCQlhOTjB1Nmp4RjU4VlA3MVZVbzJnck9KSk8yTkpsTnpYVnhZTElVZUlRTUJPdTlaUldLWXBVb294QTNjNmZjNk9xY0d3?oc=5",
-      "collected_at": "2026-12-01T17:23:02Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2184,11 +2268,11 @@
       "category": "investment",
       "title": "段永平、李录1400亿持仓披露：段永平猛砍英伟达谷歌，建仓Space X",
       "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "新浪财经_金融信息服务商",
+      "source": "新浪财经",
       "source_type": "媒体报道",
       "published_at": "2026-11-19T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mcHJFalNDdmpOT09Ra3gydlVxRS1xZzZpUmFRTTl1dmdFY3ZNX2hXTk9nN2EwU0tkZ3EzNTY0MmZkOGxHWmhUN1RMdkdMTjhfVkJNeU1HUHJtVVhzbDd2NWZ6cjFqUHh6VE5ZQTBB?oc=5",
-      "collected_at": "2026-12-05T09:02:55Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2286,7 +2370,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-18T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MdDNfZWFLalEyYnR4cGl2cEdZTm92UHItVVFxWENpSGkycGlZQllRZ01FdFFUSG5DMU9teWk4ZWhRb1BzVkZzNUU5a21IOXFPbzVWRUNB?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2748,7 +2832,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T09:16:01Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BZWY3R2hXcXBzbHJaYTB4NVBFUDE0b3dhZVdfS0xkQ19jeDNsQ3J0UUtaUVFjMmJERFRZQmtDRXBZeGc1OFU3eERMU0N3N2ZNVGt6LWtDNTl5S3FYRk9NRzl3?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2824,6 +2908,20 @@
       "summary_basis": "等待 AI 摘要"
     },
     {
+      "id": "news-09905a674380d5f649",
+      "category": "investment",
+      "title": "英伟达，段永平的投资压力测试",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "36Kr",
+      "source_type": "媒体报道",
+      "published_at": "2026-11-17T08:25:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NUGxwVVJoYlNqaUY4QmpQX1hrM0VTaTFVd2dfZ1AzbGNFZENRZk8ycU5Fd0ZVUy1OQ0lSbjNVRVpiLVY2LXR6dzZnNTdqQUtzV1dR?oc=5",
+      "collected_at": "2026-12-13T14:26:00Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
       "id": "news-b02410758c779992d1",
       "category": "investment",
       "title": "段永平最新调仓曝光！大幅减持英伟达，清仓阿里，拼多多、特斯拉获明显加仓",
@@ -2874,7 +2972,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yTHk1cVlZRW9nV0daaktnVGJEa3JqWFV5WVNqZE1rU1luX01zVUl4N2FBNzJobzlBUDN6alczTTlTTVBwVmlWMlNhdjhYdmdSUGFmWGdKNzJDTmU5Tm9PTlZ3enAyZw?oc=5",
-      "collected_at": "2026-12-10T15:22:10Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2888,7 +2986,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEVm9fcjVfOHZOcFBpLTVEVng2bkJESzNtUXpxUDRtcDAtSVNkVWM2U2dtQjVRLTF0Z1JsN3hiWGhHY2xYUWVxZkdfNUFZQmM0N2c?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2902,7 +3000,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TM0MzWnFwdV9nNkxJV0dmREtIY0Z0VFg2aXVGbGtuLWpTZTg2LTAyM3NsRnVFNUJZb0FOaG81ZUt3cDBEUEVSLVVMdUF4V09MMHUyYWR0VjJWQ3Z2U19TX0JENGVodw?oc=5",
-      "collected_at": "2026-12-06T08:51:30Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2916,7 +3014,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ1ZBOXBzb2VQcWJ5RHlaRTd2ZGpNTjZjRnFYVmJReDNnRDVJbWMzY0tEZ0hDR21ZNngzUlJ2VkhMN1MzekRyc19BZC1nOWZvMW9rSXlKNlJXbFlvSEdOMHp1NnNUZk5Qd0llYjRDWmE3Y21UNEd4SGhrRFZrdllOY2RYb2tjcThHSmh4T0QwUQ?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2944,7 +3042,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxRXlaTm1rdWJfbVlHOU1WemVjOU1RcmtNN2lVbHZ3RzJGR0ZtLWF6VU9HZ1hGdW1xaC1tcXE0OUUyWkd0SDdpYldVSU92dy0zaml2MHJ6OWxZNThoSEhZZXV3QnF6aG9zNkFJVkpqVV9wdw?oc=5",
-      "collected_at": "2026-12-11T16:23:33Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2954,11 +3052,11 @@
       "category": "investment",
       "title": "段永平三季度大幅减持英伟达，清仓阿里、新进SpaceX",
       "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "东方财富",
+      "source": "东方财富网",
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lN2JhTTduMmEtTGVPVVVmQUFTbVBheVRDS29iWkVuM3Q2WTlVRE1McFdyN3ppRWI5TFhYcDRYV3NNWUFxbDVFdzNCOHpWYTBaUnFwLUp6cjRzZzdBc3ZrOThjY1B5QQ?oc=5",
-      "collected_at": "2026-12-04T01:59:04Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -2986,7 +3084,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvUlBfc251ZXV6QUo1b0dkRFRZZUV3eHJZUkdna2owdG5KN0RuRlhzYVpuVUJkamZpNzFtaGZGdWhmWEdZbXVzM3RlS2Yzb3pSZDZKNF9Eb1NRRURucV8wckctbHp6QQ?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3000,7 +3098,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rWVpCSTFBT09pNm5vOEtZTnVELUpfSTVxMVlkbkQ1MERySHNGZkpwN0JQV3EzLV9IUFB5MktQUFFHNThZRVNlTFlQc2YtT1Vm?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3042,7 +3140,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FY1IzZHB6TS1mclhEVXJRbUJmQXN0MDFYRDYycFRoMFRSMS1VMzRScVpPT21yTV9KUXdRX2ZhOC12LWNpZGFXc0ZCdzhCQUxfV3JuRFpTcnNrTExRQ3BqTw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3056,7 +3154,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5dTlMQjFQTDZMZ0l6dGlxMFZ0Q3hZcVVEMVZ0MlBQT04tSjFoOElrQk1yQ0pTQjNoRThGamlTMDR2RHlyUU9WTWhROFc2Y2NhWWlSelh3?oc=5",
-      "collected_at": "2026-12-09T12:45:39Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3070,7 +3168,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10d2hBcngwS1ozNlkwUzY5RDUwcHBJaDZua2s5Vjl0NnZzRDVJTU02Qzl4VnFfUEtXeXRzeUNfczFzVWRNeU5IcWhHdS1nR1dCTkpFdlV3MjZBNzNxSDduNGozYkR1dw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3084,7 +3182,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92SnFoU2dSVGJRcjF0S0ppTG55eUV4MmxqQ3RvNFNTNGhXYS1WMy1lVGdyZXRFcjJKSWo3Z2JFVkZnX0RWM2NfaGM1SnNuZw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3098,7 +3196,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQblB1OEhCX0wtRVJ3Tnp2ZFNCXzczZlNOOThPdXJqalozdGY1YUcyMGE5N0szdGQ1bTlSYkpUZF94SE1id3d6bnJ5Qmp4cENXWUtpTnJYTGlScF9VcTZ2aTlNR3RVTHpmYmQwVmo0OWRncGRoVEZBbmRUbHhKU0VWcjlLdXc5NzBuR0xjb1FqOA?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3140,7 +3238,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHBUdXcxempjbjMzR0d3eGh1Z2pma2p3aG14eV84bnI5a3BjcHFDRjUzUHBjY2lsb2hMYWNvZmI5cFM5YUV4MzlEUUtkZ25TdzlnNUZpT2swaGotTHgtZk1mV0RsUktBbHY4YVJBX3FIZl9Ka2swOFhnSDRJWkk4bE5PUDJRZV80SnY5MUg4dw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3154,7 +3252,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KSWNDSWNxNkQ1ZHVGblRNTDJGVjZiclBSNW1GNG9HWWgxb3BrQzd1Mkh3NVNpcTdQYUQtYUM3MVJFR25ITF91SVozemI?oc=5",
-      "collected_at": "2026-12-07T09:50:03Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3224,7 +3322,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KYzNMNU9zNzBLQkRQXzVXME1RN054bzNfZzJiWUp1bkdFZ29adFYxZjJqU3ZZd1pVRzVkdDEtZElyVU1LamxVWGo0VHZER2JNUE5oVlNjTjUyYUtoeV9LUw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3238,7 +3336,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdTZqTmhXakQyand5emQ1VFpydjF6ZmF6dnFydVM4d3BsekZWajFEYjVScDNWVE9odUt0MTZBU05IR0JXb191ZjBqbUVIYWVKV0V3MmRjQWxKTnhwZ052SER5TktneWJ3TEE1dTVFUHJMQVVWcEpka0FpSU9QbDhMd1Z4anNFeXRpZ1Y2a0hfTWozSGkxV3l0bGpXNThQcjBJVS1SNDdGZ2U1Y2c?oc=5",
-      "collected_at": "2026-12-11T16:23:33Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3252,7 +3350,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOElKMVlzUUtOSThpMUMxMjN5dWFiNGx4aXY1S3RDOXNnQmxHbmNRQzBzVDg0OXp3VnZvdkZmakxnZjJ1TzhUd0tsRjhSVFZhazJZbmY1eEhQaE1vM3NmcG1DYndzb01aTGpfbHNDdlFLTnlYN0k0aUxyZ29UMFdadXZwN2dKM2xzdzh3N09n?oc=5",
-      "collected_at": "2026-12-11T16:23:33Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3266,7 +3364,35 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOUy02Q1lTb1FxbHBudEVTNVhJSEZFRUt1VHNEZWF2UGZCRVpjZ1ZuWE1RSjR1S19HSGU2RmN5bGMxTWVMUDJlVjFFT3F3TmdkZE9rUkJMYXREVHNUOHVTbU1TRnVzMTE1amNqaXlLLXRYYmw0dVhNc2dqUHd2bVQtTUhaV2k5SExQdENBckF5MWVHdXQ5R2Q0MlY5RVhvZGx4UlNyUk9XSjNZZEljckl2cE9lZzV3dmdvQnNSc0NpRmNmMnV5dGVPU29aWnhqSnZ6Q3lvWC1yVUJtX3ZBYm0yMGdST2h4UmVvUDg4LUVTOUxhUUg4RlBNNWpWRWVnRHlUMkNCbElDT2JfQWNoZVRvbjdpUjdIVGIwMTNuV3dpcTVOZw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
+      "id": "news-03232aa75d8c099f7d",
+      "category": "investment",
+      "title": "段永平旗下H&H三季度美股持仓市值降至171.9亿美元减持英伟达约63%_公司新闻_财经",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "证券之星",
+      "source_type": "媒体报道",
+      "published_at": "2026-11-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxTFB6NWVvTHI0T1ZfUVhnYlRNalhOQ1lSM094LTJUNFhDOVNRMXhCLWx1LXhyU3o4SGo1TU9ib2xyVnpwTUhWUUxFeXlMSnU2RmFOTXJJTWtpVWNXLXBuZQ?oc=5",
+      "collected_at": "2026-12-13T14:26:00Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
+      "id": "news-0ddf67eda1fccc203a",
+      "category": "investment",
+      "title": "段永平再出手！这只翻倍大牛股“地天板”！尾盘突然拉升，明天该涨了？",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "新浪财经_金融信息服务商",
+      "source_type": "媒体报道",
+      "published_at": "2026-11-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxPY29OWk5jam90X0VYTzQtdmdjS3hCWU9MNUptOFlyS3g5ZTdXNEJEV0t5ZEo3RXdMVWFja0lGS21GVHQwRU1rYVlzUEtaZ3k2UVJ2bHU5NnZJOXRnUVd3eC03WUotN3BldG5OZjZLOGtBQTdINXE0ZXhpMU5ncXhZbHZzTkY0VWM2R0hJNy0zdkRXYVBnWnV0UWJmQzB5dzhlY2x2Y2pmNTlVSHloaGtuQlV0OExWak55RDZUeWRqaXk0aXlsZFRRZ1E1N3JEZzJ4Vk5LVnc0Vm4zNjJGNm5fZUNkV1g3RWQ3STZVV25BYVBvcmhyT2c4anM1Zk95cndka0hLemlVd0xBWU1aWjBGc1NDM3ljUzU0Q0ZGRVRQTUc3dVhJUjRrQ3A4QVVrWU5pZVg5Y0ROS2NZTXBxUzhyWDh0V3FBY3RsQzdmeDJBUEI5elFvOWdNM0Y1X1p6bFVTX2IwOFFRZ0FLWlhrV0g5ell1MVhSTHVmU1FRTG9pUV9pOC1ZXzJydFc2TlBzMkF0cjJiOHdZSDhQQkRZU1c5NnF2RDRHczdrTHVJejdSZ0VSVVozcWNPbW9pSWhVTWJmcmJaZkJwQVR3cE5raEZrclVlMGlVaEZ0WjZOQkNiR1ZVOUdtdzc2SlZoekZKeVRaZUNjWXp3bUtucHpuZDBnSFJMRFpKdm9Pb0JPVUhOTEwwV25UZDh5Wk91T1JUb1ZtMTBod0VDWnpHMXVYd254X3k3YTVqd29QQ05sZA?oc=5",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3504,7 +3630,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-17T03:56:00Z",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qaGtRRlJRS3BRUFE2M0tQT0N2MXBPUGE2ZWw3bTloUHpXM2pnSFMxYnNjZF9PNDM2bVU2cmZ2MXFBMk8xZnM1WExJSG5BNlJLUExpLQ?oc=5",
-      "collected_at": "2026-11-17T09:12:19Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3547,20 +3673,6 @@
       "published_at": "2026-11-17T02:17:08Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xTE5wVS1laW9RTTIzZDVGSkxfZFFHVnJXeW1sQ0wwaEE1bmJvZk9vcjRpbnlEZ3otWWROWXh4UFFKZEtGZFQ0S0ZtTldQQVlYMHlUeXhCTVJGdEd0Zy1RY1Nn?oc=5",
       "collected_at": "2026-11-17T09:12:19Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-03232aa75d8c099f7d",
-      "category": "investment",
-      "title": "段永平旗下H&H三季度美股持仓市值降至171.9亿美元减持英伟达约63%_公司新闻_财经",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "证券之星",
-      "source_type": "媒体报道",
-      "published_at": "2026-11-17T02:17:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxTFB6NWVvTHI0T1ZfUVhnYlRNalhOQ1lSM094LTJUNFhDOVNRMXhCLWx1LXhyU3o4SGo1TU9ib2xyVnpwTUhWUUxFeXlMSnU2RmFOTXJJTWtpVWNXLXBuZQ?oc=5",
-      "collected_at": "2026-12-01T17:23:02Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3644,7 +3756,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-16T15:41:30Z",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82LTRyeFRkTXJLdnBBT2lTN3lsLWVHWmFvRFRSeTBOWDJDWFo5cFQwSHhsMjZWc2cwUWJRTFJTWTJOSlI0Rnl1QnBKemVORFpPd21qS3RrREJacjg4YXc?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3714,7 +3826,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-16T14:38:47Z",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0UGlmQk1YRjdIYU1nY3gxVm53QnBscFBZQlRzN0J0Yl95c3VmMmxxSDl2dThwdTRhaXVIOTZJZHVmcXk0NDUwMDRLbGJPNW9JRkV3d29nVWNnRFhVaDBmdQ?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3756,7 +3868,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-16T09:24:51Z",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wV2F2RXNxQUo1U2RRR3EtcXoxM3hjVGxoYnFVSndxUlRUTXNDM3JVQWRFRUYzTnBSRHNaMjBMWXhEUGFpUEloVjlGcC1IM0xhTTdR?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3771,20 +3883,6 @@
       "published_at": "2026-11-16T09:23:17Z",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0tGSXVtZldLVjZOYlNpVUVoWFVEbmdjOFVVODVNS1d2b2Vwdjdndkk4dHVzbUlZckFUZWJ2NnIzODIxbGJ1ZEpwRXEzYTNrVzJTeUJPUUUzZVRINVd1OEQyVmhhMnA0TjVPZlZDRjVFazI0MWhuT1NwQ1JJSkk0eGZ6NWNDS0dkd0txOUFYVU1pUnNWOXl3a3hzMlNQOUU?oc=5",
       "collected_at": "2026-11-20T08:31:46Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-bdf285dcc976bf583f",
-      "category": "investment",
-      "title": "段永平最新发声！谈英伟达持仓，“不想急着逃”",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "Sohu",
-      "source_type": "媒体报道",
-      "published_at": "2026-11-16T09:04:15Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa0s3cExlcm55RVpjRVVtVWFBbUpGZ2gwQ19jRHlnV25GU0ZKYk50a1dqY1JwZUU0OEEyQ3UxckVxRXF1V1hwYXNqcHFNVW5Ed1dSbGFYbGNQN2c1UWJMQlVSMFpxTmFDZjI4UFppMHJPWVBtMDRpWkhjaXI5WDMxLUs2LU1qd2dU?oc=5",
-      "collected_at": "2026-12-01T17:23:02Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3813,6 +3911,20 @@
       "published_at": "2026-11-16T08:29:00Z",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmVUNvN2dOUmowNFNpa0M4LURGSFhLS3pBRHg3c0FyU0FwdV9ENFdERUJYeG9mUk1BQWk1X1YwbXlpS0I5LXFvazRZUzhLR1dLc1N6ZThn?oc=5",
       "collected_at": "2026-12-01T17:23:02Z",
+      "verification": "需核验",
+      "summary_status": "pending",
+      "summary_basis": "等待 AI 摘要"
+    },
+    {
+      "id": "news-bdf285dcc976bf583f",
+      "category": "investment",
+      "title": "段永平最新发声！谈英伟达持仓，“不想急着逃”",
+      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
+      "source": "Sohu",
+      "source_type": "媒体报道",
+      "published_at": "2026-11-16T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa0s3cExlcm55RVpjRVVtVWFBbUpGZ2gwQ19jRHlnV25GU0ZKYk50a1dqY1JwZUU0OEEyQ3UxckVxRXF1V1hwYXNqcHFNVW5Ed1dSbGFYbGNQN2c1UWJMQlVSMFpxTmFDZjI4UFppMHJPWVBtMDRpWkhjaXI5WDMxLUs2LU1qd2dU?oc=5",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3882,7 +3994,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-16T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42cmwxYTFuRWY4Ulp1Tnl1bW1ueGlYekpFQlI1RlpzNzVRQ0VwYmkzZGZwVEw3bVpkeWRlcXBBNV9DaHdOTDFxX01VUno0MTE0cVpXbGxWb0dVOF83aWZHeDFrOE9rdw?oc=5",
-      "collected_at": "2026-12-09T12:45:39Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3938,7 +4050,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-16T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53UGdjWE5zY1EzaGoyV2lVb0ZTTlpDLW5WTS1IOEhuRG5LR3dFSHZONFNqT0xwTDhKR2xnWmtDMW5aNXh1ZENCU251TXIzYXdnVVMyLS12cFR4WllKeHhVSVg5OEJ6OTA?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3966,7 +4078,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-16T00:25:43Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91bmZqcDJPU0xMVElLa0ZNTlUxU2ZqcTAySHFMZVJQeHhoZFFuaGYyMkNUT3ZFcHN4TmZKeGVOcFh4Vk5PaHZIaUFjS1dsakZ4dWh6ZXNJT2ktZUZUbldOcGl3?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -3980,7 +4092,7 @@
       "source_type": "监管披露",
       "published_at": "2026-11-16T00:00:00Z",
       "url": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/xslForm13F_X02/primary_doc.xml",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "原始披露",
       "summary_status": "source",
       "summary_basis": "监管披露说明"
@@ -4036,7 +4148,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-14T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoYmJzQk4tblZkWFRjU3p0TzNoajFMR1ZSc2o3aHBuRnFtSmlLOGZxb2Q1b2Y5eVRodHRMZ3NTZHQtVEVqNElhblFvTHJvUTR4RXItS2NCSWE2NDN4LVJESQ?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -4274,7 +4386,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-13T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vRzl4X3VIV292MDlxWWZDVFcxSmlGenZwSS1EX2pYNXZ1bHRYY19WV2hFdVdXdTUtWFNTQzlsLU9lX0lVSmpIX3JsdG5XdlRuNnZJ?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -5170,7 +5282,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-11T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56dkJHSDFMbkxHZm1FakdCS3UtT25lZ0c5dndLY1NtNkpOQTJ2M0U2SW1yeWxZVXVEUlJxR3lyODNaU0ROYl9sUWN5WkhxOGI3X1BXMzhsb29DMnNzRkQ3Mw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -5310,7 +5422,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-08T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8ybkt4XzRMLTdYX3RHVUxBV3JfVlZLREtTMEUzQWtxdFhSVlJwV3ktay1Tc0JaQmoyT2tXSFVmNmdjcTNDSmIyV1RHdTBoR2czNTdJ?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -5366,7 +5478,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-11-05T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwTklEMTJKbVN3Ty1MRVZOcGVyWm5RdHdyd2RiODdjSGVUdDM1UXN1b0RubzI2UzNmcHNmdFA2Wk5SdHFwMFJPU0pKeW9sTmxkelhJZ0pYNmZGSnZIcXJsVg?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -5898,7 +6010,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-10-28T07:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XSFI4dTlTOWZ2LU9DM3EwU091X2lQX2hPU1N3NENhNWlTRzlOMjZWdVJkbllUa2FBbHJsQzRCOUZfcWJyNjkwbzZzcW9OUG5RcndxNGx3?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -6220,7 +6332,7 @@
       "source_type": "媒体报道",
       "published_at": "2026-10-27T07:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNU1BreDZqWWRYRXhBLXRrMHBFeDlVOXdTdi04WHBFWWh6SzFURG5CTDdZcThYZFI5Vi1GcmdvTmtOMjFORWsyY09DZmtiQ3I2UjNkb2NTTm1xVUlUSzN5Yw?oc=5",
-      "collected_at": "2026-12-12T15:35:15Z",
+      "collected_at": "2026-12-13T14:26:00Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
@@ -6921,118 +7033,6 @@
       "published_at": "2026-10-22T10:28:22Z",
       "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxOYzVUVU5SVmEyU3FIdXdDOUhOM1VKb2NidHFZNzRTUkxOd2hua2FLejZ1aWFzXzI1TW01a0xqV0o1Z2hxQV9XcWJuTzBEbkFCUVlXQ2RrSVpiT0NfWGlWbkl6TFhxd2RTWU0zdDBySTFJX052RFc1aXF4Sl9WbkxPSmZqSldkT0ZzUzQ1aHBWd29UQ2g0RGdHaVNOWW4wejY4ckhfRXIxU2ZPdVhwc01KZENWSzFVUXlhZTVfaUs2d3A3NWkyVnJSZlpPQ2xRcldkOFVFRjgzQXd3TzMxbEJEeU9JTkh5UEFRcVltamRRbV9fUFJtYVlaUzQyZEk4VVVBcDZKcVIwMUdtRDd2QmQwOVl5MGlDVDB1UC1tV3NDWnF5MENRc1dUUmNqU2FjeFBvUTRHQVNBOU9yenRDRFRFc1hYLVRhZXpxQ0MwV25HeEIxZ0MtZk5INnBIak9PS3didkxQR0RJN2praDE2MU0zbUNlYUNwSWNTQ0xxMlRMWDNCbUJRN182dm9uT1AzbkdwWUJTZ05sMVgyRXZjRjJqV3RicEhsZHhTUGtSWTNlTnpZbDhlS0d6dzRPaEdxOXo2TUhDZ0c1bVFrSWZTS3p6dTdEeExOdTBLQUNtMnBkekctUGZER1FaYXRORWRUbHVxUHpJdEFPWTkydUJzVmt4OWFBOWpMTngyZ2ZxRzllSVlNUkRGUEJaWGZnRFJkNnV3dThqX1V0SHFWNS05MEktQTUzd1hENXpMd2dzdl85NXlsT0FHSFRqNXI3czJHTWJMdmFDSkhzLWw1X2lSRUdyNDBKVkFNZGJSd3R1TkROZl9VbTVBTnhMWG1SNDVYZWdZOU83R09zOHExb1FOYUpz?oc=5",
       "collected_at": "2026-10-26T06:12:49Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-eb5c3358e8b2f1261d",
-      "category": "interview",
-      "title": "段永平又发声了！还要继续买_精品推荐",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "证券之星",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-22T08:57:40Z",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHRDZqWWhlMmJkZ2FDbTVBY3htdWoxUTlzRGVVY01mRjFtbXN4bk83bS16N21HdDRJMVo2QUo3VXlraGFYTFVyaTI0Y1UtUE9lRUVPQUJQcGtNdWQxdlRlVTF3?oc=5",
-      "collected_at": "2026-10-26T06:12:49Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-c948f950984b744dc0",
-      "category": "personal",
-      "title": "泡泡玛特连跌6日累计跌超14% 段永平：还会再买，但不会超过10%",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "东方财富",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-22T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vMlM3WXB6N1lSQXRaNmxsZUEwVVRha2plTWJpSFp6Y2o2NklpYmFYR0hWOTNHUVF3Q2FoT0J0elZoRnNHcDNQc2dZdGZMNURKYllnM0g0TG9EVDZOSk9iaDZuU29sZw?oc=5",
-      "collected_at": "2026-11-04T07:29:19Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-acd420cee907c26ae4",
-      "category": "interview",
-      "title": "泡泡玛特六连跌，段永平此前称还会再买一些",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "21财经",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-22T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGZteTVHUmpQd0xwcjNJNUFEQU5NeEFpc2t4V0RGb2U0VGpPa0JhRjdGYm5NQ3AyS3MyUTE3UEFJWHBra0JzREk3Z01CaE5aSy1WN2Q5UjAtRFFDQnhTcE5nanM1UGl5Z2Nub1FlMHpYY3B4ZlFuT0RzX2JHMXlleUZMaDdjQ0tZWGNLNExGOA?oc=5",
-      "collected_at": "2026-11-04T07:29:19Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-4219150e62aea6ccac",
-      "category": "investment",
-      "title": "泡泡玛特六连跌，“亏麻了”的段永平仍想加仓",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "新浪财经",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-22T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUDNNTVc2NXNKX0pKcXM4OEIzSEhvVlJEWGpHb2hHSHl3Q3ZWU1AxNW41dkt6VC1FM0xkbjRfQkotamcwNDA3Q3FpdTFiNldfd2Z0VF9hN0Z4SThxcl9uZDJ2b1pSNmJwbXhTV1RkTFpHOFdLU0lrRkRjMHVlNkpBeUFKRTNiY25wZjVTVWcwUGQzdGtHSjh6cFBDcTFIOG1CWXBtby1temFBTjN3bGw4ZXc2bmUyOE5Ud2d0NV9jNjViNUdhMEVBV05FMW55Z2xzSG9hSnA4WXBFTDlRdlE0LWhmNV90eVpBYkYyUU1CdC11LW9hTWxpUGlXQnNJUU9IdmRrMEdRUDZhdDg?oc=5",
-      "collected_at": "2026-10-27T06:16:36Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-75d27ba00e58efcc00",
-      "category": "investment",
-      "title": "段永平表态将继续增持泡泡玛特持股比例升至8.01%_公司新闻_财经",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "证券之星",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-22T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tWjIyNHAwMmd4SkxCR2d5TEFBX3Zsa0F0VkplVzdJRkljVndDYnRfZ2NMM1djVXVVcU1UQS1DbFdqNkhuckRRUGlJOFZva081YmdCOW0wU1Y5NHFVZVlFeQ?oc=5",
-      "collected_at": "2026-11-04T07:29:19Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-81abd8caae5e34b6f9",
-      "category": "personal",
-      "title": "泡泡玛特五连跌！段永平：还会再买一些",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "新浪财经",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-22T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80c2tDT1ZSVnU4QjdLUEVxUWRPMFRzQlhiUHdXeU94bkR6eU5uTUtXVU5DT2NXcEFwYVFfYkhNOFlxeXg3SkZTdzRjenVFQ1JHblVwSFVCZkY1TWdjRzk3Ul9TcnpnMjV1TjkwZXFsZlI1RG1wS1dOWg?oc=5",
-      "collected_at": "2026-11-04T07:29:19Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-f02bc0df387644c91c",
-      "category": "personal",
-      "title": "泡泡玛特连续6日跌超14%！段永平：还会再买一些，但不会超过10%，不然公司该有意见了",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "搜狐网",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-22T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3Nl9OZ1hCalJiU1NneC1JQ2daRjdJSGpGd0xIaUhwTUhnTVFuRjdOSnRlbk5wOXhIVmdKaTE1NEhuQm9mUnhqUFpneDVGMlduOGw5c0Nn?oc=5",
-      "collected_at": "2026-11-04T07:29:19Z",
-      "verification": "需核验",
-      "summary_status": "pending",
-      "summary_basis": "等待 AI 摘要"
-    },
-    {
-      "id": "news-7e87495656809908a1",
-      "category": "investment",
-      "title": "投资泡泡玛特或浮亏20亿港元 段永平最新回应",
-      "summary": "媒体检索结果，请打开原报道核验上下文与原始引述。",
-      "source": "新浪财经",
-      "source_type": "媒体报道",
-      "published_at": "2026-10-22T07:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zU0FYUUNGR1dJWDZ2MXhJeGRaTndRSGp0WkJ2VDhkSktsWnM4cm90cG1KT2kxWXkwX2o1OHptQWVyZFNnNXFleFlyaUpIclRzcERsODhxWWxMU054bmJoSk9yV3ptTmU4X0lmSVlTN1JtYnFnamdmaw?oc=5",
-      "collected_at": "2026-11-04T07:29:19Z",
       "verification": "需核验",
       "summary_status": "pending",
       "summary_basis": "等待 AI 摘要"
